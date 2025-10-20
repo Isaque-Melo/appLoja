@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057987808641",
+    "project_id": "apploja-741d7",
+    "storage_bucket": "apploja-741d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057987808641:android:3b8cba89f7918603382c80",
+        "android_client_info": {
+          "package_name": "com.example.apploja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCafQld1_xOBnuRHpq-TeSViYjNR_-izSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
